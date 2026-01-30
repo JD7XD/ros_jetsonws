@@ -1,0 +1,6 @@
+#Interpolate the route
+geometry_msgs/PoseStamped current_pose
+geometry_msgs/PointStamped[] points
+---
+nav_interfaces/Waypose[] wayposes
+std_msgs/Bool interpolated

@@ -1,0 +1,4 @@
+bool stop
+---
+uint8 resp_code
+string resp_string

@@ -1,0 +1,14 @@
+<library path="ugv_net_bridge_plugins">
+  <class type="ugv_net_bridge::RteRxServicePlugin"
+    base_class_type="ugv_net_bridge::BridgeService">
+    <description>RTE receiver service plugin</description>
+  </class>
+  <class type="ugv_net_bridge::NavTxServicePlugin"
+    base_class_type="ugv_net_bridge::BridgeService">
+    <description>NAV sender service plugin</description>
+  </class>
+   <class type="ugv_net_bridge::SonarTxServicePlugin"
+         base_class_type="ugv_net_bridge::BridgeService">
+    <description>SONAR obstacle transmitter (fragmented) service plugin</description>
+  </class>
+</library>

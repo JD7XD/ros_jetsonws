@@ -1,0 +1,11 @@
+
+#goal definition
+uint8 mission_type
+geometry_msgs/PointStamped[] points
+---
+#result definition
+int32 error_code
+string result
+---
+#feedback definition
+int16 last_crossed_waypoint_id

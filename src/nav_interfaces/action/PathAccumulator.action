@@ -1,0 +1,9 @@
+#goal definition
+std_msgs/Empty goal
+---
+#result definition
+string status
+nav_msgs/Path path
+---
+#feedback definition
+nav_msgs/Path path

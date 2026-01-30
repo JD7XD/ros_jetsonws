@@ -1,0 +1,31 @@
+ugv_net_bridge_node:
+  ros__parameters:
+    plugin_classes:
+      # - "ugv_net_bridge::RteRxServicePlugin"
+      # - "ugv_net_bridge::NavTxServicePlugin"
+      - "ugv_net_bridge::SonarTxServicePlugin"
+
+    # RTE Receiver params
+    rte.bind_ip: "192.168.0.15"
+    rte.bind_port: 55555
+    rte.accept_ip: "192.168.0.10"
+    rte.accept_port: 0
+    rte.enable_encryption: true
+    # NAV Sender params
+    nav.local_ip: "192.168.81.9"
+    nav.gis_ip: "192.168.81.1"
+    nav.gis_port: 4501
+    nav.odom_topic: "/eca_a9/odometry" #"/odometry/gps_utm"
+    nav.target_frame: "world"
+    nav.min_publish_period_ms: 0
+    nav.utm_zone: 43
+    nav.utm_north: true
+    nav.enable_encryption: true
+    # SON Sender
+    son.topic: "/sonar_obstacles_array"
+    son.local_ip: "192.168.81.91"
+    son.server_ip: "192.168.81.1"
+    son.server_port: 4510
+    son.max_payload_bytes: 9000
+    son.min_publish_period_ms: 0
+    son.enable_encryption: true

@@ -1,0 +1,6 @@
+uint8 AUTONOMOUS_MODE=1
+uint8 STANDBY_MODE=0
+uint8 mode
+---
+uint8 resp_code
+string resp_string

@@ -1,0 +1,18 @@
+deltat_client:
+  ros__parameters:
+
+    mode: "83P"              # options: 83P or 83B
+    listen_ip: "192.168.81.9"
+    listen_port: 4041
+
+    remote_ip: "192.168.81.92"
+    remote_port: 4040
+
+    frame_id: "sonar_frame"
+
+    simulation: false        # set true to use simulated pings (subscribing to sonar_83b topic) for bag file mode set false
+    bag_file_mode: false   # set true to read pings from bag file instead of live sonar
+    bag_file_path: /home/mglocadmin/MicroG_ECA9/niot_ws/processedTVG.83b  # path to bag file if bag_file_mode is true
+    # /home/mglocadmin/Downloads/26_11_2025/83b_withenabledagcofdefaultgain.83b";
+    sound_velocity_mps: 1500.0
+    range_code: "40m"        # options: 5m, 10m, 20m...300m	

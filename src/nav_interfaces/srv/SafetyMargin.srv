@@ -1,0 +1,8 @@
+#request defintion
+geometry_msgs/PointStamped[] points
+std_msgs/Bool mine_sweeping
+---
+#response definition
+std_msgs/Bool margin_generated
+geometry_msgs/PolygonStamped safety_polygon
+geometry_msgs/PolygonStamped alert_polygon

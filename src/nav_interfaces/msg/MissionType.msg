@@ -1,0 +1,2 @@
+uint8 CLEARANCE_HEIGHT = 1
+uint8 REF_DEPTH = 2

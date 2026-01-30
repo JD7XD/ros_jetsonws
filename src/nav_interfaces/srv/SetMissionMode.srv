@@ -1,0 +1,8 @@
+# REQUEST
+uint8 mission_type
+
+ 
+---
+# RESPONSE
+bool success
+string message

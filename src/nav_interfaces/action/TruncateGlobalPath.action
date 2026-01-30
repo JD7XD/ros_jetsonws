@@ -1,0 +1,9 @@
+#goal definition
+std_msgs/Empty goal
+---
+#result definition
+string status
+int32 last_visited_waypoint
+---
+#feedback definition
+int32 last_visited_waypoint

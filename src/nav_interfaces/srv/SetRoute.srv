@@ -1,0 +1,4 @@
+nav_msgs/Path path
+---
+uint8 resp_code
+string resp_string

@@ -1,0 +1,34 @@
+<launch>
+
+    <node
+        pkg="sonar_83p_reader"
+        exec="sonar_83p_live"
+        name="sonar_83p_live"
+        output="screen"
+
+    />
+
+    <node
+        pkg="sonar_83p_reader"
+        exec="obj_sonar_83p"
+        name="obj_sonar_83p"
+        output="screen"
+    />
+
+    <include
+        file="$(find-pkg-share ugv_net_bridge)/launch/ugv_net_bridge.launch.py"
+    />
+
+    <!-- not required for now<node
+        pkg="tf2_ros"
+        exec="static_transform_publisher"
+        name="world_to_sonar_tf"
+        output="screen"
+        args="0 0 0 0 0 0 1 world sonar_frame"
+    />
+
+    <include
+        file="$(find-pkg-share obstacle_detector)/launch/obstacle_detection_tracker.launch"
+    /> -->
+
+</launch>

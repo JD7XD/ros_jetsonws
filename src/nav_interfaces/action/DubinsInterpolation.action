@@ -1,0 +1,10 @@
+#goal definition
+geometry_msgs/PoseStamped current_pose
+geometry_msgs/PointStamped[] points
+---
+#result definition
+nav_interfaces/Waypose[] wayposes
+std_msgs/Bool interpolated
+---
+#feedback definition
+nav_interfaces/Waypose[] wayposes
