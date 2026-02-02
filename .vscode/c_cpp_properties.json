@@ -1,0 +1,24 @@
+{
+  "configurations": [
+    {
+      "browse": {
+        "databaseFilename": "${workspaceFolder}/.vscode/browse.vc.db",
+        "limitSymbolsToIncludedHeaders": false
+      },
+      "includePath": [
+        "/opt/ros/humble/include/**",
+        "/home/mglocadmin/Documents/jetson_push/src/deltat_ros/include/**",
+        "/home/mglocadmin/Documents/jetson_push/src/message_bridge/include/**",
+        "/home/mglocadmin/Documents/jetson_push/src/sonar_83p_reader/include/**",
+        "/home/mglocadmin/Documents/jetson_push/src/ugv_net_bridge/include/**",
+        "/usr/include/**"
+      ],
+      "name": "ros2",
+      "intelliSenseMode": "gcc-x64",
+      "compilerPath": "/usr/bin/gcc",
+      "cStandard": "gnu11",
+      "cppStandard": "c++17"
+    }
+  ],
+  "version": 4
+}
